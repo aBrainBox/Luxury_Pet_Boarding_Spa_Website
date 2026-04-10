@@ -146,6 +146,28 @@ a:hover {
     color: var(--accent-color) !important;
 }
 
+@media (max-width: 1199.98px) {
+    .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--surface-color);
+        padding: 20px;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        z-index: 1000;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    [data-theme="dark"] .navbar-collapse {
+        background: var(--surface-color);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+    }
+}
+
 .theme-toggle-btn {
     background: transparent;
     border: none;
