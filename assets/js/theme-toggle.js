@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.documentElement.setAttribute('lang', 'ar');
             if (rtlBtn) {
                 rtlBtn.className = 'nav-icon-btn active';
-                rtlBtn.innerHTML = '<i class="fas fa-language"></i>';
+                rtlBtn.innerHTML = 'RTL';
                 rtlBtn.title = 'Switch to LTR';
             }
             
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.documentElement.setAttribute('lang', 'en');
             if (rtlBtn) {
                 rtlBtn.className = 'nav-icon-btn';
-                rtlBtn.innerHTML = '<i class="fas fa-language"></i>';
+                rtlBtn.innerHTML = 'RTL';
                 rtlBtn.title = 'Switch to RTL';
             }
             
@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const rtlBtn = document.createElement('button');
                 rtlBtn.id = 'rtlToggleAuto';
                 rtlBtn.className = 'nav-icon-btn';
-                rtlBtn.innerHTML = '<i class="fas fa-language"></i>';
+                rtlBtn.innerHTML = 'RTL';
                 
                 rtlLi.appendChild(rtlBtn);
                 parent.insertBefore(rtlLi, themeToggleItem);
@@ -110,11 +110,11 @@ document.addEventListener('DOMContentLoaded', () => {
         allRtlToggles.forEach(btn => {
             if (isRtl) {
                 btn.className = 'nav-icon-btn active';
-                btn.innerHTML = '<i class="fas fa-language"></i>';
+                btn.innerHTML = 'RTL';
                 btn.title = 'Switch to LTR';
             } else {
                 btn.className = 'nav-icon-btn';
-                btn.innerHTML = '<i class="fas fa-language"></i>';
+                btn.innerHTML = 'RTL';
                 btn.title = 'Switch to RTL';
             }
         });
